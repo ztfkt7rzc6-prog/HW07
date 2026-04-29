@@ -1,0 +1,11 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.pdb
+*.pch
+*.obj
+*.sln
+UpgradeLog.htm
+Backup/
